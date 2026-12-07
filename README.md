@@ -75,7 +75,7 @@ Software Engineer
 
 ## 개인 프로젝트
 
-**jubeat-jubility** ([github.com/fold-ej/jubeat-jubility](https://github.com/fold-ej/jubeat-jubility))
+**jubeat-jubility** ([사이트](https://fold-ej.github.io/jubeat-jubility/), [저장소](https://github.com/fold-ej/jubeat-jubility))
 
 - 리듬게임 플레이 데이터를 계산·시각화하는 브라우저 스크립트 개발 (JavaScript)
 
