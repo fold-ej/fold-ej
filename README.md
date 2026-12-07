@@ -72,3 +72,15 @@ Software Engineer
 **ICPC Asia Seoul Regional** (2021 58th place)
 
 **UCPC** (2023 예선 66th place)
+
+## 개인 프로젝트
+
+**jubeat-jubility** ([github.com/fold-ej/jubeat-jubility](https://github.com/fold-ej/jubeat-jubility))
+
+- 리듬게임 플레이 데이터를 계산·시각화하는 브라우저 스크립트 개발 (JavaScript)
+
+**디스코드 봇 개발 및 운영** (Python, discord.py)
+
+- iTunes API로 랜덤 곡을 추천하고 미리듣기 음원을 채널에 전송하는 음악 추천 봇 개발
+- 오프라인 매장의 유튜브 라이브 방송 화면을 캡처해 디스코드 채널로 전달하는 봇 개발
+- 개인 홈서버(MacBook Air)에서 상시 운영
