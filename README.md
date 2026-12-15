@@ -62,25 +62,11 @@
 - GPA 3.42 / 4.5
 - 운영체제, 컴퓨터구조론, 데이터베이스시스템및응용 등 이수
 
-## AI 활용 경험
-
-- LangGraph 기반 LLM 가구 추천 파이프라인 개발 및 서비스 운영
-- LLM 코드 생성용 3D 모델링 라이브러리 설계, 사내 3D 생성 서비스에 채택
-- Claude Code·Codex로 계획·리뷰·검증 절차를 갖춰 실무 개발
-
 ## 스킬
 
 GitHub, Python, C, C++, TypeScript, PostgreSQL, 구글 API, Docker, GitHub Actions, CAD, Siemens NX, Cursor, Claude
 
-## 언어
-
-- 영어: 일상 회화
-
 ## 주요 경험
-
-**SDN 기반 WebRTC Orchestration 서버 구현** (졸업프로젝트)
-
-- 스마트 홈 WebRTC 서버를 Kubernetes 환경에 구축하고, 자체 모니터링 툴로 SDN망 내에서 관리
 
 **한양대학교 보안동아리 ICEWALL**
 
